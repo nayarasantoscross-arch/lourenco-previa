@@ -47,3 +47,8 @@ button.ft{cursor:pointer}.ft img{width:100%;height:100%;object-fit:contain;displ
 @media(max-width:560px){.pdc{grid-template-columns:1fr}.pdc .ft{aspect-ratio:4/3}}
 
 .prc small{display:block;font-size:.86em;line-height:1.35;overflow-wrap:anywhere}
+
+#loja h2{margin:26px 0 14px}#ln{scroll-margin-top:90px;outline:0}.et{margin:0 0 34px;padding-top:20px;border-top:1px solid var(--ln)}.eth{font-size:1.35rem;margin:0 0 4px}.et>p{margin:0 0 14px}.et .vit{margin-bottom:14px}.et>.b,.lmais .b{cursor:pointer;font:700 1rem A,Arial}
+.fila{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:1000px){.fila{display:flex;overflow-x:auto;scroll-snap-type:x proximity;gap:14px;padding-bottom:12px}.fila>li{flex:0 0 min(250px,78vw);scroll-snap-align:start}}
+#loja .lf{grid-template-columns:2fr 1fr 1fr}.et>.b.o,.lmais .b.o{border:0}
+@media(max-width:700px){#loja .lf{grid-template-columns:1fr 1fr}#loja .lf label:first-child{grid-column:1/-1}#loja .lf>*{min-width:0}#loja .lf select{width:100%}#lc{flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px}#lc button{flex:none}}
