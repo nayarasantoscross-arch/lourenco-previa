@@ -54,3 +54,6 @@ button.ft{cursor:pointer}.ft img{width:100%;height:100%;object-fit:contain;displ
 @media(max-width:700px){#loja .lf{grid-template-columns:1fr 1fr}#loja .lf label:first-child{grid-column:1/-1}#loja .lf>*{min-width:0}#loja .lf select{width:100%}#lc{flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px}#lc button{flex:none}}
 .lof{margin:26px 0 34px}.lfs{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}.lfs li{display:flex;flex-direction:column;background:#fff;border:1px solid var(--ln);border-radius:18px;padding:18px;margin:0}.lfs h3{margin:0 0 4px;font-size:1.2rem}.lfs li p{margin:0 0 12px;line-height:1.4}.lfs .b{margin-top:auto;text-align:center}
 .pd2 .b{text-align:center;justify-content:center}
+
+.van{list-style:none;margin:30px 0 22px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:26px}.van li{border-top:3px solid var(--ar);padding-top:12px;margin:0}.van h2{font-size:1.12rem;margin:0 0 6px}.van p{margin:0}#loja{scroll-margin-top:90px}
+@media(max-width:960px){.van{grid-template-columns:1fr 1fr}}@media(max-width:480px){.van{grid-template-columns:1fr;gap:18px}}
